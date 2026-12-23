@@ -1,0 +1,29 @@
+# 敏感凭据、真实节点配置与私钥文件（严禁入库）
+.env
+.env.*
+!.env.example
+*.key
+*.pem
+*.crt
+id_rsa*
+id_ed25519*
+secrets.*
+*secret*
+local/
+*.local.*
+nodes.json
+nodes.yaml
+sbn_state.json
+config.json
+relay.json
+metadata.json
+clash.yaml
+
+# 备份、缓存与运行日志
+backups/
+*.bak
+*.bak.*
+*.tmp
+*.tmp.*
+*.log
+cache.db
